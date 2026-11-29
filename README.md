@@ -16,12 +16,6 @@ dsh plugin --profile desktop add -w github:Qaiii/Restart
 
 或：侧边栏 **Plugins → Add plugin**，spec 填 `https://github.com/Qaiii/Restart`（安装并启用 bundle）。
 
-本地开发拷贝（直接链接本目录）：
-
-```powershell
-dsh plugin --profile desktop add -w D:\CodeProject\Deepseek-Harness-Plugins\ReStart
-```
-
 安装后浏览器半通常需要刷新一次页面才会出现菜单行。
 
 ## 用法
